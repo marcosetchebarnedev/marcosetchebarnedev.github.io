@@ -3,11 +3,11 @@
         <head>
           <meta charset="utf-8">
           <meta name="viewport" content="width=device-width, initial-scale=1">
-          <meta name="description" content="Marcos Etchebarne crea workflows de IA para revisar PRs y preparar releases.">
+          <meta name="description" content="Cómo Marcos Etchebarne trabaja con Producto, desarrolla features, cuida el rendimiento e impulsa la adopción de IA en el equipo.">
           <title>Forma de trabajo · Marcos Etchebarne</title>
           <link rel="canonical" href="https://marcosetchebarnedev.github.io/forma-de-trabajo.html">
           <meta property="og:title" content="Forma de trabajo · Marcos Etchebarne">
-          <meta property="og:description" content="Marcos Etchebarne crea workflows de IA para revisar PRs y preparar releases.">
+          <meta property="og:description" content="Cómo Marcos Etchebarne trabaja con Producto, desarrolla features, cuida el rendimiento e impulsa la adopción de IA en el equipo.">
           <meta property="og:url" content="https://marcosetchebarnedev.github.io/forma-de-trabajo.html">
           <meta property="og:type" content="website">
           <meta property="og:site_name" content="Marcos Etchebarne">
@@ -21,8 +21,9 @@
           <link rel="icon" href="favicon.ico?v=terminal" sizes="16x16 32x32 48x48">
           <link rel="icon" href="favicon.svg?v=terminal" type="image/svg+xml" sizes="any">
           <link rel="stylesheet" href="styles.css?v=adaptive-footer">
-          <link rel="stylesheet" href="perfil.css?v=oncall-graph">
+          <link rel="stylesheet" href="perfil.css?v=work-feature-lifecycle">
           <script src="menu.js?v=adaptive-footer" defer></script>
+          <script src="work-oncall.js" defer></script>
         <link rel="alternate" hreflang="es" href="forma-de-trabajo.html">
           <link rel="alternate" hreflang="en" href="en/how-i-work.html">
           </head>
@@ -43,12 +44,37 @@
   <header class="work-hero">
     <div class="profile-heading work-heading">
       <h1>Cómo trabajo</h1>
-      <p class="profile-intro">Impulso el uso de IA en el equipo y creo workflows reutilizables para revisar PRs y preparar releases.</p>
+      <p class="profile-intro">Me hago cargo de las features desde que definimos el problema hasta que las operamos en producción.</p>
+    </div>
+    <img class="work-illustration" src="assets/workflow-illustration.svg" alt="" width="560" height="387">
+  </header>
+
+  <section class="work-story-section" aria-labelledby="ciclo-de-trabajo">
+    <h2 class="visually-hidden" id="ciclo-de-trabajo">Cómo llevo un cambio a producción</h2>
+    <ol class="work-story">
+      <li>
+        <h3>Defino con Producto</h3>
+        <p>Acordamos qué problema resolver, cómo mejorar la experiencia del usuario y qué medir.</p>
+      </li>
+      <li>
+        <h3>Construyo y valido</h3>
+        <p>Participo en el desarrollo, las pruebas y el despliegue. Cuido el rendimiento de la aplicación.</p>
+      </li>
+      <li>
+        <h3 id="guardia">Monitoreo y hago guardia</h3>
+        <p>Mido el impacto en producción. Atiendo alertas y gestiono los incidentes hasta estabilizar el servicio.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="profile-section work-ai" aria-labelledby="adopcion-de-ia">
+    <div class="work-ai-intro">
+      <h2 class="profile-section-title" id="adopcion-de-ia">Adopción de IA en el equipo</h2>
+      <p>Impulso el uso de IA con skills y workflows que el equipo puede reutilizar. La skill de guardia es un ejemplo.</p>
     </div>
     <figure class="oncall-figure">
       <figcaption id="revision-de-guardia">
         <strong>Skill de guardia</strong>
-        <span>Un workflow que armé para el equipo.</span>
       </figcaption>
       <!-- Marks from the Datadog press kit and OpenAI brand assets. -->
       <div class="oncall-tools">
@@ -83,48 +109,43 @@
         <li><svg class="oncall-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h10l4 4v14H5zm10 0v5h4m-11 4h8m-8 4h6"/></svg><strong>Postmortem</strong><span>Cronología y acciones</span></li>
       </ul>
     </figure>
-  </header>
-
-  <section class="work-story-section" aria-labelledby="ciclo-de-trabajo">
-    <h2 class="visually-hidden" id="ciclo-de-trabajo">Cómo llevo un cambio a producción</h2>
-    <ol class="work-story">
-      <li>
-        <h3>Defino con el equipo</h3>
-        <p>Cuestiono supuestos, propongo alternativas y acordamos cómo medir el resultado.</p>
-      </li>
-      <li>
-        <h3>Construyo para entregar</h3>
-        <p>Implemento, pruebo y coordino el despliegue con los equipos que dependen del cambio.</p>
-      </li>
-      <li>
-        <h3 id="guardia">Me hago cargo en producción</h3>
-        <p>Monitoreo el cambio. Si hay un incidente en guardia, evalúo el impacto, corrijo o escalo y sigo hasta estabilizar el servicio.</p>
-      </li>
-    </ol>
   </section>
 
   <section class="profile-section work-activity" aria-labelledby="actividad">
     <h2 class="profile-section-title" id="actividad">Contribuciones en Mercado Libre</h2>
     <p class="work-period">2023–2026 · Corte al 2 de diciembre de 2026</p>
-    <dl class="work-numbers">
-      <div><dt>PRs revisados</dt><dd>575</dd></div>
-      <div><dt>PRs propios mergeados</dt><dd>362</dd></div>
-      <div><dt>Procesos de release a producción</dt><dd>64</dd></div>
-      <div><dt>Alertas con intervención</dt><dd>60</dd></div>
-    </dl>
-    <details class="work-breakdown">
-      <summary>Ver PRs por año</summary>
-      <table>
-        <thead><tr><th scope="col">Año</th><th scope="col">Creados</th><th scope="col">Mergeados</th><th scope="col">Revisados</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">2023</th><td>90</td><td>67</td><td>58</td></tr>
-          <tr><th scope="row">2024</th><td>97</td><td>73</td><td>97</td></tr>
-          <tr><th scope="row">2025</th><td>88</td><td>64</td><td>180</td></tr>
-          <tr><th scope="row">2026</th><td>218</td><td>158</td><td>240</td></tr>
-        </tbody>
-      </table>
-      <p>Las revisiones se agrupan por año de creación del PR.</p>
-    </details>
+    <div class="work-contributions">
+      <div>
+        <dl class="work-numbers">
+          <div><dt>PRs revisados</dt><dd>575</dd></div>
+          <div><dt>PRs propios mergeados</dt><dd>362</dd></div>
+          <div><dt>Procesos de release a producción</dt><dd>64</dd></div>
+          <div><dt>Alertas con intervención</dt><dd>60</dd></div>
+        </dl>
+        <details class="work-breakdown">
+          <summary>Ver desglose de PRs</summary>
+          <table>
+            <thead><tr><th scope="col">Año</th><th scope="col">Creados</th><th scope="col">Mergeados</th><th scope="col">Revisados</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">2023</th><td>90</td><td>67</td><td>58</td></tr>
+              <tr><th scope="row">2024</th><td>97</td><td>73</td><td>97</td></tr>
+              <tr><th scope="row">2025</th><td>88</td><td>64</td><td>180</td></tr>
+              <tr><th scope="row">2026</th><td>218</td><td>158</td><td>240</td></tr>
+            </tbody>
+          </table>
+          <p>Las revisiones se agrupan por año de creación del PR.</p>
+        </details>
+      </div>
+      <figure class="work-review-chart">
+        <figcaption>PRs revisados por año</figcaption>
+        <dl class="work-review-bars">
+          <div><dt>2023</dt><dd><span aria-hidden="true" class="work-review-track"><span style="--review-share:24.17%"></span></span><strong>58</strong></dd></div>
+          <div><dt>2024</dt><dd><span aria-hidden="true" class="work-review-track"><span style="--review-share:40.42%"></span></span><strong>97</strong></dd></div>
+          <div><dt>2025</dt><dd><span aria-hidden="true" class="work-review-track"><span style="--review-share:75.00%"></span></span><strong>180</strong></dd></div>
+          <div><dt>2026</dt><dd><span aria-hidden="true" class="work-review-track"><span style="--review-share:100.00%"></span></span><strong>240</strong></dd></div>
+        </dl>
+      </figure>
+    </div>
   </section>
 
   <section class="profile-section" aria-labelledby="entregas">

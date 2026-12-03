@@ -3,11 +3,11 @@
         <head>
           <meta charset="utf-8">
           <meta name="viewport" content="width=device-width, initial-scale=1">
-          <meta name="description" content="Marcos Etchebarne builds AI workflows for reviewing PRs and preparing releases.">
+          <meta name="description" content="How Marcos Etchebarne works with Product, ships features, improves performance, and helps his team adopt AI.">
           <title>How I Work · Marcos Etchebarne</title>
           <link rel="canonical" href="https://marcosetchebarnedev.github.io/en/how-i-work.html">
           <meta property="og:title" content="How I Work · Marcos Etchebarne">
-          <meta property="og:description" content="Marcos Etchebarne builds AI workflows for reviewing PRs and preparing releases.">
+          <meta property="og:description" content="How Marcos Etchebarne works with Product, ships features, improves performance, and helps his team adopt AI.">
           <meta property="og:url" content="https://marcosetchebarnedev.github.io/en/how-i-work.html">
           <meta property="og:type" content="website">
           <meta property="og:site_name" content="Marcos Etchebarne">
@@ -21,8 +21,9 @@
           <link rel="icon" href="../favicon.ico?v=terminal" sizes="16x16 32x32 48x48">
           <link rel="icon" href="../favicon.svg?v=terminal" type="image/svg+xml" sizes="any">
           <link rel="stylesheet" href="../styles.css?v=adaptive-footer">
-          <link rel="stylesheet" href="../perfil.css?v=oncall-graph">
+          <link rel="stylesheet" href="../perfil.css?v=work-feature-lifecycle">
           <script src="../menu.js?v=adaptive-footer" defer></script>
+          <script src="../work-oncall.js" defer></script>
         <link rel="alternate" hreflang="es" href="../forma-de-trabajo.html">
           <link rel="alternate" hreflang="en" href="how-i-work.html">
           </head>
@@ -43,12 +44,37 @@
   <header class="work-hero">
     <div class="profile-heading work-heading">
       <h1>How I work</h1>
-      <p class="profile-intro">I help my team adopt AI by building reusable workflows for reviewing PRs and preparing releases.</p>
+      <p class="profile-intro">I own features from the first conversation about the problem through operating them in production.</p>
+    </div>
+    <img class="work-illustration" src="../assets/workflow-illustration.svg" alt="" width="560" height="387">
+  </header>
+
+  <section class="work-story-section" aria-labelledby="ciclo-de-trabajo">
+    <h2 class="visually-hidden" id="ciclo-de-trabajo">How I ship changes</h2>
+    <ol class="work-story">
+      <li>
+        <h3>Define with Product</h3>
+        <p>We agree on the problem, how to improve the user experience, and what to measure.</p>
+      </li>
+      <li>
+        <h3>Build and validate</h3>
+        <p>I take part in development, testing, and rollout, with attention to application performance.</p>
+      </li>
+      <li>
+        <h3 id="guardia">Monitor and take on-call shifts</h3>
+        <p>I track production impact, respond to alerts, and see incidents through until the service is stable.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="profile-section work-ai" aria-labelledby="adopcion-de-ia">
+    <div class="work-ai-intro">
+      <h2 class="profile-section-title" id="adopcion-de-ia">Helping the team adopt AI</h2>
+      <p>I build and share AI skills and workflows the team can reuse. The on-call review skill is one example.</p>
     </div>
     <figure class="oncall-figure">
       <figcaption id="revision-de-guardia">
         <strong>On-call review skill</strong>
-        <span>A workflow I built for the team.</span>
       </figcaption>
       <!-- Marks from the Datadog press kit and OpenAI brand assets. -->
       <div class="oncall-tools">
@@ -83,48 +109,43 @@
         <li><svg class="oncall-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h10l4 4v14H5zm10 0v5h4m-11 4h8m-8 4h6"/></svg><strong>Postmortem</strong><span>Timeline and action items</span></li>
       </ul>
     </figure>
-  </header>
-
-  <section class="work-story-section" aria-labelledby="ciclo-de-trabajo">
-    <h2 class="visually-hidden" id="ciclo-de-trabajo">How I ship changes</h2>
-    <ol class="work-story">
-      <li>
-        <h3>Define the problem together</h3>
-        <p>I challenge assumptions, propose options, and agree with the team on how to measure the outcome.</p>
-      </li>
-      <li>
-        <h3>Build and ship</h3>
-        <p>I implement, test, and coordinate the rollout with the teams that rely on the change.</p>
-      </li>
-      <li>
-        <h3 id="guardia">Own it in production</h3>
-        <p>I monitor the change. On call, I assess impact, fix or escalate incidents, and follow through until the service is stable.</p>
-      </li>
-    </ol>
   </section>
 
   <section class="profile-section work-activity" aria-labelledby="actividad">
     <h2 class="profile-section-title" id="actividad">Contributions at Mercado Libre</h2>
     <p class="work-period">2023–2026 · As of December 2, 2026</p>
-    <dl class="work-numbers">
-      <div><dt>Pull requests reviewed</dt><dd>575</dd></div>
-      <div><dt>My pull requests merged</dt><dd>362</dd></div>
-      <div><dt>Production release processes</dt><dd>64</dd></div>
-      <div><dt>Alerts I acted on</dt><dd>60</dd></div>
-    </dl>
-    <details class="work-breakdown">
-      <summary>View pull requests by year</summary>
-      <table>
-        <thead><tr><th scope="col">Year</th><th scope="col">Opened</th><th scope="col">Merged</th><th scope="col">Reviewed</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">2023</th><td>90</td><td>67</td><td>58</td></tr>
-          <tr><th scope="row">2024</th><td>97</td><td>73</td><td>97</td></tr>
-          <tr><th scope="row">2025</th><td>88</td><td>64</td><td>180</td></tr>
-          <tr><th scope="row">2026</th><td>218</td><td>158</td><td>240</td></tr>
-        </tbody>
-      </table>
-      <p>Reviews are grouped by the year the pull request was opened.</p>
-    </details>
+    <div class="work-contributions">
+      <div>
+        <dl class="work-numbers">
+          <div><dt>Pull requests reviewed</dt><dd>575</dd></div>
+          <div><dt>My pull requests merged</dt><dd>362</dd></div>
+          <div><dt>Production release processes</dt><dd>64</dd></div>
+          <div><dt>Alerts I acted on</dt><dd>60</dd></div>
+        </dl>
+        <details class="work-breakdown">
+          <summary>View PR breakdown</summary>
+          <table>
+            <thead><tr><th scope="col">Year</th><th scope="col">Opened</th><th scope="col">Merged</th><th scope="col">Reviewed</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">2023</th><td>90</td><td>67</td><td>58</td></tr>
+              <tr><th scope="row">2024</th><td>97</td><td>73</td><td>97</td></tr>
+              <tr><th scope="row">2025</th><td>88</td><td>64</td><td>180</td></tr>
+              <tr><th scope="row">2026</th><td>218</td><td>158</td><td>240</td></tr>
+            </tbody>
+          </table>
+          <p>Reviews are grouped by the year the pull request was opened.</p>
+        </details>
+      </div>
+      <figure class="work-review-chart">
+        <figcaption>PRs reviewed by year</figcaption>
+        <dl class="work-review-bars">
+          <div><dt>2023</dt><dd><span aria-hidden="true" class="work-review-track"><span style="--review-share:24.17%"></span></span><strong>58</strong></dd></div>
+          <div><dt>2024</dt><dd><span aria-hidden="true" class="work-review-track"><span style="--review-share:40.42%"></span></span><strong>97</strong></dd></div>
+          <div><dt>2025</dt><dd><span aria-hidden="true" class="work-review-track"><span style="--review-share:75.00%"></span></span><strong>180</strong></dd></div>
+          <div><dt>2026</dt><dd><span aria-hidden="true" class="work-review-track"><span style="--review-share:100.00%"></span></span><strong>240</strong></dd></div>
+        </dl>
+      </figure>
+    </div>
   </section>
 
   <section class="profile-section" aria-labelledby="entregas">
