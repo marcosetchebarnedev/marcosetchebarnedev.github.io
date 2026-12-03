@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44">
+  <!-- Institutional flag reference: https://nacional.uy/noticias/hace-122-anos-se-creaba-nuestra-bandera-institucional -->
+  <defs><clipPath id="cloth"><path d="M11 8c9-4 16 3 28-1v23c-12 4-19-3-28 1z"/></clipPath></defs>
+  <path d="M9.5 41V7" stroke="#465265" stroke-linecap="round" stroke-width="2.5"/>
+  <circle cx="9.5" cy="6.5" r="2.4" fill="#d6a659"/>
+  <g clip-path="url(#cloth)">
+    <path d="M10 4h31v30H10z" fill="#174588"/>
+    <path d="m9 27 31-23 4 10-31 23z" fill="#fff"/>
+    <text x="11.8" y="29.6" transform="rotate(-35 11.8 29.6)" fill="#c12640" font-family="Arial,sans-serif" font-size="6.4" font-weight="bold" textLength="26" lengthAdjust="spacingAndGlyphs">C.N. de F.</text>
+  </g>
+  <path d="M11 8c9-4 16 3 28-1v23c-12 4-19-3-28 1z" fill="none" stroke="#183c78" stroke-width=".65"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40">
+  <!-- Flag reference: https://www.usa.gov/flag -->
+  <defs><path id="star" d="m0-.6.15.41h.43L.23.08l.13.42L0 .24l-.36.26.13-.42-.35-.27h.43Z"/></defs>
+  <path fill="#fff" d="M0 0h60v40H0z"/>
+  <path fill="#ba3a4a" d="M0 0h60v3.08H0zm0 6.15h60v3.08H0zm0 6.16h60v3.08H0zm0 6.15h60v3.08H0zm0 6.16h60v3.08H0zm0 6.15h60v3.08H0zm0 6.15h60V40H0z"/>
+  <path fill="#344779" d="M0 0h24v21.54H0z"/>
+  <g fill="#fff" transform="translate(0 1) scale(1 1.42)">
+    <use href="#star" x="2" y="1.55"/><use href="#star" x="6" y="1.55"/><use href="#star" x="10" y="1.55"/><use href="#star" x="14" y="1.55"/><use href="#star" x="18" y="1.55"/><use href="#star" x="22" y="1.55"/>
+    <use href="#star" x="4" y="3.12"/><use href="#star" x="8" y="3.12"/><use href="#star" x="12" y="3.12"/><use href="#star" x="16" y="3.12"/><use href="#star" x="20" y="3.12"/>
+    <use href="#star" x="2" y="4.69"/><use href="#star" x="6" y="4.69"/><use href="#star" x="10" y="4.69"/><use href="#star" x="14" y="4.69"/><use href="#star" x="18" y="4.69"/><use href="#star" x="22" y="4.69"/>
+    <use href="#star" x="4" y="6.26"/><use href="#star" x="8" y="6.26"/><use href="#star" x="12" y="6.26"/><use href="#star" x="16" y="6.26"/><use href="#star" x="20" y="6.26"/>
+    <use href="#star" x="2" y="7.83"/><use href="#star" x="6" y="7.83"/><use href="#star" x="10" y="7.83"/><use href="#star" x="14" y="7.83"/><use href="#star" x="18" y="7.83"/><use href="#star" x="22" y="7.83"/>
+    <use href="#star" x="4" y="9.4"/><use href="#star" x="8" y="9.4"/><use href="#star" x="12" y="9.4"/><use href="#star" x="16" y="9.4"/><use href="#star" x="20" y="9.4"/>
+    <use href="#star" x="2" y="10.97"/><use href="#star" x="6" y="10.97"/><use href="#star" x="10" y="10.97"/><use href="#star" x="14" y="10.97"/><use href="#star" x="18" y="10.97"/><use href="#star" x="22" y="10.97"/>
+    <use href="#star" x="4" y="12.540000000000001"/><use href="#star" x="8" y="12.540000000000001"/><use href="#star" x="12" y="12.540000000000001"/><use href="#star" x="16" y="12.540000000000001"/><use href="#star" x="20" y="12.540000000000001"/>
+    <use href="#star" x="2" y="14.110000000000001"/><use href="#star" x="6" y="14.110000000000001"/><use href="#star" x="10" y="14.110000000000001"/><use href="#star" x="14" y="14.110000000000001"/><use href="#star" x="18" y="14.110000000000001"/><use href="#star" x="22" y="14.110000000000001"/>
+  </g>
+</svg>

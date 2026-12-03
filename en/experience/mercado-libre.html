@@ -1,0 +1,272 @@
+<!doctype html>
+        <html lang="en" id="arriba">
+        <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <meta name="description" content="Marcos Etchebarne&#x27;s work on product, coupons, and AI at Mercado Libre.">
+          <title>Mercado Libre · Marcos Etchebarne</title>
+          <link rel="stylesheet" href="../../styles.css">
+          <link rel="stylesheet" href="../../experiencia/mercado-libre.css">
+          <script src="../../menu.js" defer></script>
+          <script src="../../experiencia/mercado-libre.js" defer></script>
+        <link rel="alternate" hreflang="es" href="../../experiencia/mercado-libre.html">
+          <link rel="alternate" hreflang="en" href="mercado-libre.html">
+          </head>
+        <body>
+
+      <a class="skip" href="#contenido">Skip to content</a>
+      <header class="site-header">
+        <a class="wordmark" href="../index.html">Marcos Etchebarne</a>
+        <button class="menu-toggle" type="button" aria-controls="menu-principal" aria-expanded="false">Menu</button>
+        <nav class="nav-links" id="menu-principal" aria-label="Main navigation" data-open="false">
+          <a href="../index.html">Home</a><a href="../experience.html" aria-current="page">Experience</a><a href="../projects.html">Projects</a><a href="../how-i-work.html">How I Work</a><a href="../../assets/Marcos-Etchebarne-CV.pdf">CV</a><a href="../about.html">About Me</a>
+        </nav>
+        <nav class="language-switch" aria-label="Language"><a href="../../experiencia/mercado-libre.html" lang="es" hreflang="es" aria-label="Leer en español"><img class="language-flag" src="../../assets/flag-spain.svg" alt="" width="18" height="12">ES</a><span lang="en" aria-current="true" aria-label="English"><img class="language-flag" src="../../assets/flag-us.svg" alt="" width="18" height="12">EN</span></nav>
+      </header>
+
+
+        <main id="contenido">
+  <div class="case-cover cover--mercado">
+    <img src="../../assets/mercado-libre-logo.png" alt="Mercado Libre logo">
+  </div>
+    <article class="article-body reading mercado-cases">
+    <p class="article-meta">Since October 2022</p>
+    <h1>Senior Software Engineer at Mercado Libre</h1>
+
+    <section class="meli-story" aria-labelledby="descuento">
+      <h2 id="descuento">Showing prices with coupon discounts</h2>
+      <p class="story-note">Stackable coupons · From Brazil to every market</p>
+      <div class="discount-layout">
+        <figure class="discount-demo">
+          <div class="discount-product">
+            <img src="../../assets/charlton-reclinable.webp" alt="Black Charlton recliner" width="1024" height="1024">
+          </div>
+          <figcaption>
+            <span class="discount-title">Charlton recliner</span>
+            <del>UYU 15,999</del>
+            <div class="discount-price">
+              <strong>UYU 7,338</strong><span class="discount-percent">54% OFF</span>
+            </div>
+            <span class="discount-coupon">
+              <svg viewBox="0 0 20 16" width="17" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 2h14v3a3 3 0 0 0 0 6v3H3v-3a3 3 0 0 0 0-6V2Z"/><path d="M10 4.5v1.2m0 1.7v1.2m0 1.7v1.2"/></svg>
+              with coupon
+            </span>
+            <a class="marked-link product-source" href="https://articulo.mercadolibre.com.uy/MLU-715618494-sillon-reclinable-charlton-butaca-sofa-living-_JM?searchVariation=183113700140" target="_blank" rel="noopener">View listing</a>
+          </figcaption>
+        </figure>
+        <ol class="discount-milestones" aria-label="From experiment to rollout">
+          <li><strong>We ran an experiment in Brazil</strong><p>I helped define the experiment and implemented changes to display prices with stackable coupons in search, product pages, cart, and checkout.</p></li>
+          <li><strong>We validated the impact</strong><p>I analyzed the results with Product. Business metrics improved.</p></li>
+          <li><strong>We expanded it to every market</strong><p>I helped roll out the change, monitor it in production, and follow up on the results.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="meli-story support-story" aria-labelledby="agente">
+      <h2 id="agente">AI support agent</h2>
+      <div class="support-layout" data-support-demo>
+        <section class="support-chat support-chat--manual" data-support-chat="manual" aria-labelledby="soporte-antes">
+          <header class="support-head">
+            <span class="support-avatar" aria-hidden="true"></span>
+            <div class="support-heading">
+              <h3 id="soporte-antes">Before · Customer support team</h3>
+              <span>Manual lookup and escalation</span>
+            </div>
+            <button type="button" data-support-play hidden>Play</button>
+          </header>
+          <div class="support-body">
+            <div class="support-transcript" data-support-transcript role="log" aria-label="Conversation with customer support" tabindex="0">
+              <div class="support-message support-user" data-support-turn="question" hidden>
+                <p>Hi, I can't apply SAVE10. This is what I see.</p>
+                <figure class="support-attachment">
+                  <figcaption>Screenshot from the shopper</figcaption>
+                  <span>SAVE10</span>
+                  <strong>The coupon couldn't be applied</strong>
+                </figure>
+              </div>
+              <div class="support-message support-agent" data-support-turn="acknowledge" hidden>
+                <span>Customer support</span>
+                <p>Hi. I'll check with the coupons team and get back to you here.</p>
+              </div>
+              <p class="support-event" data-support-turn="escalate" hidden>Customer support escalates the request to someone on the coupons team.</p>
+              <div class="support-message support-user" data-support-turn="followup" hidden>
+                <p>Do I have to wait before placing my order?</p>
+              </div>
+              <p class="support-event" data-support-turn="eligibility" hidden>Later · The coupons team confirms the account is outside the eligible audience.</p>
+              <div class="support-message support-agent" data-support-turn="courtesy" hidden>
+                <span>Customer support</span>
+                <p>SAVE10 doesn't apply to your account. Here's a courtesy coupon so you can complete your order.</p>
+                <span class="support-voucher">COURTESY10</span>
+              </div>
+              <div class="support-typing" data-support-typing aria-hidden="true" hidden>
+                <span>Typing…</span><i></i><i></i><i></i>
+              </div>
+              <noscript><p>Customer support checks with the coupons team. After waiting, they confirm that SAVE10 doesn't apply and offer the shopper a courtesy coupon.</p></noscript>
+            </div>
+          </div>
+          <p class="support-status" data-support-status role="status">Waiting for a message…</p>
+        </section>
+        <section class="support-chat" data-support-chat="agent" aria-labelledby="soporte-ahora">
+          <header class="support-head">
+            <span class="support-avatar" aria-hidden="true"></span>
+            <div class="support-heading">
+              <h3 id="soporte-ahora">Now · AI agent</h3>
+              <span>Resolved in the chat</span>
+            </div>
+            <button type="button" data-support-play hidden>Play</button>
+          </header>
+          <div class="support-body">
+            <div class="support-transcript" data-support-transcript role="log" aria-label="Conversation with the AI agent" tabindex="0">
+              <div class="support-message support-user" data-support-turn="question" hidden>
+                <p>Hi, I can't apply SAVE10. This is what I see.</p>
+                <figure class="support-attachment">
+                  <figcaption>Screenshot from the shopper</figcaption>
+                  <span>SAVE10</span>
+                  <strong>The coupon couldn't be applied</strong>
+                </figure>
+              </div>
+              <div class="support-message support-agent" data-support-turn="answer" hidden>
+                <span>Support agent</span>
+                <p>I checked the coupon. Your account is no longer eligible to use it.</p>
+              </div>
+              <div class="support-message support-user" data-support-turn="followup" hidden>
+                <p>Can I use it on a different order?</p>
+              </div>
+              <div class="support-message support-agent" data-support-turn="followup-answer" hidden>
+                <span>Support agent</span>
+                <p>Eligibility is checked per account. Choosing a different product won't make the coupon eligible.</p>
+              </div>
+              <div class="support-message support-user" data-support-turn="thanks" hidden>
+                <p>Got it, thanks!</p>
+              </div>
+              <div class="support-typing" data-support-typing aria-hidden="true" hidden>
+                <span>Typing…</span><i></i><i></i><i></i>
+              </div>
+              <noscript><p>The agent checks the coupon rules and explains why the shopper's account is no longer eligible.</p></noscript>
+            </div>
+          </div>
+          <p class="support-status" data-support-status role="status">Waiting for a message…</p>
+        </section>
+      </div>
+      <div class="support-explain">
+        <div class="support-flow" aria-label="AI agent workflow">
+          <ol>
+            <li data-support-node><span class="support-flow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3M7 9h10M7 13h7m-7 4h5"/></svg></span><strong>Read the coupon</strong></li>
+            <li data-support-node><span class="support-flow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span><strong>Call the API</strong></li>
+            <li data-support-node><span class="support-flow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10Z"/><path d="m8 12 2.5 2.5L16 9"/></svg></span><strong>Check eligibility</strong></li>
+            <li data-support-node><span class="support-flow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11a7 7 0 0 1-7 7H8l-4 3v-5a7 7 0 0 1-1-5V9a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5Z"/><path d="M8 9h8m-8 4h5"/></svg></span><strong>Respond</strong></li>
+          </ol>
+        </div>
+        <ul class="support-impact" aria-label="Support agent outcomes">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><strong>Thousands of hours</strong><span>saved for support</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4V7Z"/><path d="M14 9v1m0 4v1"/></svg><strong>Budget</strong><span>protected</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m13 2-8 12h6l-1 8 9-12h-6Z"/></svg><strong>Immediate</strong><span>response</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="meli-story campaign-story" aria-labelledby="campanas">
+      <h2 id="campanas">AI-powered campaigns</h2>
+      <p class="story-note">I integrated an LLM that turns commercial goals into coupon proposals.</p>
+      <div class="campaign-demo" data-campaign-demo hidden>
+        <form class="campaign-input" data-campaign-form>
+          <h3>New campaign <small>Demo</small></h3>
+          <label for="objetivo-campana">Business goal</label>
+          <textarea id="objetivo-campana" name="goal" rows="3" required maxlength="220">Increase electronics purchases by people who have already visited the category.</textarea>
+          <label for="presupuesto-campana">Budget (UYU)</label>
+          <input id="presupuesto-campana" name="budget" type="number" min="100" max="10000000" step="1" value="50000" required>
+          <button class="campaign-button" type="submit">Generate coupon</button>
+        </form>
+        <div class="campaign-preview">
+          <div class="campaign-empty" data-campaign-empty>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></svg></span>
+            <strong>Coupon proposal</strong>
+            <p>Generate a coupon to review its configuration.</p>
+          </div>
+          <article data-campaign-result hidden>
+            <header class="campaign-result-head">
+              <h3 data-campaign-field="name"></h3>
+              <span class="campaign-state" data-campaign-state>Awaiting approval</span>
+            </header>
+            <p class="campaign-result-goal" data-campaign-field="goal"></p>
+            <dl class="campaign-config">
+              <div><dt>Discount</dt><dd data-campaign-field="discount"></dd></div>
+              <div><dt>Per-order cap</dt><dd data-campaign-field="cap"></dd></div>
+              <div><dt>Audience</dt><dd data-campaign-field="audience"></dd></div>
+              <div><dt>Targeting</dt><dd data-campaign-field="segment"></dd></div>
+              <div><dt>Starts</dt><dd data-campaign-field="start"></dd></div>
+              <div><dt>Ends</dt><dd data-campaign-field="end"></dd></div>
+            </dl>
+            <div class="campaign-actions" data-campaign-actions>
+              <button type="button" class="campaign-button campaign-secondary" data-campaign-edit>Edit end date</button>
+              <button type="button" class="campaign-button" data-campaign-approve>Approve coupon</button>
+            </div>
+            <form class="campaign-date-editor" data-campaign-editor hidden>
+              <label for="fecha-fin-campana">New end date</label>
+              <input id="fecha-fin-campana" name="end" type="date" required>
+              <div class="campaign-actions">
+                <button type="button" class="campaign-button campaign-secondary" data-campaign-cancel>Cancel</button>
+                <button type="submit" class="campaign-button">Save date</button>
+              </div>
+            </form>
+            <p class="campaign-feedback" data-campaign-feedback role="status"></p>
+          </article>
+        </div>
+      </div>
+      <ul class="campaign-metrics" aria-label="AI-powered campaign outcomes">
+        <li><strong>90%</strong><span>Commercial team adoption</span></li>
+        <li><strong>+80%</strong><span>Better results against campaign goals than before</span></li>
+        <li><strong>+96%</strong><span>Higher usage than before</span></li>
+        <li><strong>Nearly 100%</strong><span>Less campaign setup time</span></li>
+      </ul>
+    </section>
+
+    <section class="meli-story performance-story" aria-labelledby="performance">
+      <h2 id="performance">Performance</h2>
+      <div class="performance-layout">
+        <div class="performance-case" aria-labelledby="lotes">
+          <h3 id="lotes">Asynchronous batch processing</h3>
+          <p class="batch-description">We previously updated <strong>40,000 objects</strong> one by one. I redesigned the workflow to process them asynchronously in <strong>batches of 20</strong>.</p>
+          <p class="batch-description">The full dataset updated faster and reached production with less risk of stale data.</p>
+        </div>
+        <div class="performance-case" aria-labelledby="latencia">
+          <h3 id="latencia">Infrastructure and latency</h3>
+          <div class="performance-stats">
+            <div class="performance-stat">
+              <div><strong>−23%</strong><span>Infrastructure costs</span></div>
+              <div class="performance-bar" aria-hidden="true"><span style="width: 77%"></span></div>
+            </div>
+            <div class="performance-stat">
+              <div><strong>−34%</strong><span>Application latency</span></div>
+              <div class="performance-bar" aria-hidden="true"><span style="width: 66%"></span></div>
+            </div>
+          </div>
+          <div class="performance-errors"><span>HTTP 400</span><span>HTTP 500</span><strong>Bugs fixed</strong></div>
+          <p class="performance-note">I identified bottlenecks, adjusted resource allocation, optimized endpoints, and fixed timeouts.</p>
+        </div>
+      </div>
+    </section>
+
+    <p class="return"><a class="marked-link" href="../experience.html">Experience</a><a class="marked-link" href="../how-i-work.html">How I Work</a></p>
+  </article>
+</main>
+
+
+      <footer>
+        <div class="back-top"><a class="marked-link" href="#arriba">Back to top</a></div>
+        <nav class="footer-links" aria-label="Contact links">
+      <a class="footer-cv" href="../../assets/Marcos-Etchebarne-CV.pdf">CV</a>
+      <a class="social-link" href="mailto:marcosetchebarnedev@gmail.com" aria-label="Email me" title="Email">
+        <span class="mail-icon" aria-hidden="true"></span>
+      </a>
+      <a class="social-link" href="https://github.com/marcosetchebarnedev" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+        <img src="../../assets/github-mark.png" alt="" width="24" height="24">
+      </a>
+      <a class="social-link" href="https://www.linkedin.com/in/marcosetchebarnedev/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+        <img src="../../assets/linkedin-mark.png" alt="" width="24" height="24">
+      </a>
+    </nav>
+      </footer>
+
+        </body>
+        </html>
