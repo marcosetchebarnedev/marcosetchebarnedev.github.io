@@ -338,6 +338,7 @@ img { display: block; max-width: 100%; }
 .article-body .return { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 22px; }
 
 .back-top { display: grid; place-items: center; min-height: 82px; background: #24483f; color: #fff; }
+.back-top[hidden] { display: none; }
 .back-top a { font-size: .79rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; text-decoration: none; }
 .back-top a:hover { color: #c5eadb; }
 .footer-links {

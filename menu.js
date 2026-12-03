@@ -27,3 +27,16 @@ if (languageLink) {
   syncLanguageSection();
   window.addEventListener("hashchange", syncLanguageSection);
 }
+
+const backToTop = document.querySelector(".back-top");
+if (backToTop) {
+  const updateBackToTop = () => {
+    const viewport = document.documentElement;
+    const pageHeight = viewport.scrollHeight - backToTop.getBoundingClientRect().height;
+    backToTop.hidden = pageHeight <= viewport.clientHeight + 1;
+  };
+
+  updateBackToTop();
+  window.addEventListener("resize", updateBackToTop);
+  new ResizeObserver(() => requestAnimationFrame(updateBackToTop)).observe(document.body);
+}
