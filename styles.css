@@ -237,6 +237,7 @@ img { display: block; max-width: 100%; }
 .card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 50px; }
 .card-grid--project { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; }
 .card-grid--project .entry-cover { aspect-ratio: 16 / 10; }
+.card-grid--project .entry-cover picture { position: absolute; inset: 0; display: block; }
 .card-grid--project .entry-cover img { object-fit: contain; }
 .entry { min-width: 0; }
 .entry-link { display: block; text-decoration: none; }
@@ -393,6 +394,8 @@ img { display: block; max-width: 100%; }
   .entry-name { margin-top: 9px; font-size: .83rem; }
   .entry-meta { font-size: .7rem; }
   .card-grid--project { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+  .card-grid--project .entry-cover { aspect-ratio: 2 / 3; max-height: 560px; }
+  .card-grid--project .entry-cover picture img { object-fit: cover; object-position: center top; }
   .listing { padding-block: 46px 58px; }
   .article-body { padding-block: 39px 59px; }
 }

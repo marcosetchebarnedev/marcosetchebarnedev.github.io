@@ -63,6 +63,7 @@
   background: currentColor;
   box-shadow: 7px 0 currentColor, 14px 0 currentColor;
 }
+.project-preview picture { display: block; }
 .project-preview img { display: block; width: 100%; height: auto; }
 
 .project-section, .project-technology { margin-top: clamp(28px, 7vw, 72px); }
