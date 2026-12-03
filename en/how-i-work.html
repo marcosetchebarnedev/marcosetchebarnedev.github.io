@@ -20,10 +20,10 @@
           <meta property="og:image:alt" content="Portrait of Marcos Etchebarne, Senior Software Engineer, on the portfolio’s green background.">
           <link rel="icon" href="../favicon.ico?v=terminal" sizes="16x16 32x32 48x48">
           <link rel="icon" href="../favicon.svg?v=terminal" type="image/svg+xml" sizes="any">
-          <link rel="stylesheet" href="../styles.css?v=adaptive-footer">
-          <link rel="stylesheet" href="../perfil.css?v=work-feature-lifecycle">
+          <link rel="stylesheet" href="../styles.css?v=centered-nav">
+          <link rel="stylesheet" href="../perfil.css?v=oncall-flow">
           <script src="../menu.js?v=adaptive-footer" defer></script>
-          <script src="../work-oncall.js" defer></script>
+          <script src="../work-oncall.js?v=oncall-flow" defer></script>
         <link rel="alternate" hreflang="es" href="../forma-de-trabajo.html">
           <link rel="alternate" hreflang="en" href="how-i-work.html">
           </head>
@@ -31,7 +31,6 @@
 
       <a class="skip" href="#contenido">Skip to content</a>
       <header class="site-header">
-        <a class="wordmark" href="index.html">Marcos Etchebarne</a>
         <button class="menu-toggle" type="button" aria-controls="menu-principal" aria-expanded="false">Menu</button>
         <nav class="nav-links" id="menu-principal" aria-label="Main navigation" data-open="false">
           <a href="index.html">Home</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="how-i-work.html" aria-current="page">How I Work</a><a href="../assets/Marcos-Etchebarne-CV.pdf">CV</a><a href="about.html">About Me</a>
@@ -78,6 +77,10 @@
       </figcaption>
       <!-- Marks from the Datadog press kit and OpenAI brand assets. -->
       <div class="oncall-tools">
+        <svg class="oncall-mcp-wire" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path id="oncall-mcp-line" pathLength="100" d="M0 4H100"/>
+          <use class="oncall-pulse" href="#oncall-mcp-line"/>
+        </svg>
         <div class="oncall-tool">
           <img src="../assets/datadog-mark.svg" alt="" width="30" height="30">
           <strong>Datadog</strong>
@@ -91,7 +94,10 @@
         </div>
       </div>
       <svg class="oncall-wires oncall-fork" viewBox="0 0 240 24" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path d="M180 0v6Q180 12 174 12H66Q60 12 60 18V24M180 6V24"/>
+        <path id="oncall-triage-wire" pathLength="100" d="M180 0v6Q180 12 174 12H66Q60 12 60 18V24"/>
+        <use class="oncall-pulse" href="#oncall-triage-wire"/>
+        <path id="oncall-investigation-wire" pathLength="100" d="M180 0V24"/>
+        <use class="oncall-pulse" href="#oncall-investigation-wire"/>
       </svg>
       <p class="oncall-branch-label">Parallel subagents</p>
       <ul class="oncall-agents" aria-label="Parallel subagents">
@@ -99,8 +105,16 @@
         <li><svg class="oncall-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v5l3 2m6-2a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg><div><strong>Investigation</strong><span>Timeline and context</span></div></li>
       </ul>
       <svg class="oncall-wires oncall-merge" viewBox="0 0 240 40" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path d="M60 0v5q0 6 6 6h48q6 0 6 6v15M180 0v5q0 6-6 6h-48q-6 0-6 6v15"/>
-        <path d="M40 40v-6q0-5 5-5h150q5 0 5 5v6M120 32v8"/>
+        <path id="oncall-left-evidence" pathLength="100" d="M60 0v5q0 6 6 6h48q6 0 6 6v12"/>
+        <use class="oncall-pulse oncall-inbound" href="#oncall-left-evidence"/>
+        <path id="oncall-right-evidence" pathLength="100" d="M180 0v5q0 6-6 6h-48q-6 0-6 6v12"/>
+        <use class="oncall-pulse oncall-inbound" href="#oncall-right-evidence"/>
+        <path id="oncall-summary-wire" pathLength="100" d="M120 29H45q-5 0-5 5v6"/>
+        <use class="oncall-pulse oncall-outbound" href="#oncall-summary-wire"/>
+        <path id="oncall-pr-wire" pathLength="100" d="M120 29v11"/>
+        <use class="oncall-pulse oncall-outbound" href="#oncall-pr-wire"/>
+        <path id="oncall-postmortem-wire" pathLength="100" d="M120 29h75q5 0 5 5v6"/>
+        <use class="oncall-pulse oncall-outbound" href="#oncall-postmortem-wire"/>
         <circle cx="120" cy="29" r="2"/>
       </svg>
       <ul class="oncall-results">

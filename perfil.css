@@ -72,12 +72,16 @@
 .oncall-figure strong, .oncall-figure span { display: block; }
 .oncall-figure figcaption strong { color: var(--text); font-size: 1.3rem; line-height: 1.1; }
 .oncall-tools { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.oncall-tools::before {
+.oncall-mcp-wire {
   position: absolute;
-  inset: 15px 32% auto;
-  border-top: 1px solid #a395b8;
-  content: "";
+  inset: 11px 32% auto;
+  width: 36%;
+  height: 8px;
+  overflow: visible;
+  fill: none;
+  stroke: #a395b8;
 }
+.oncall-mcp-wire path { vector-effect: non-scaling-stroke; }
 .oncall-tool {
   position: relative;
   min-width: 0;
@@ -100,6 +104,14 @@
 .oncall-wires { display: block; width: 100%; stroke: #8bb09d; fill: none; }
 .oncall-wires path { vector-effect: non-scaling-stroke; }
 .oncall-wires circle { fill: #437660; stroke: none; }
+.oncall-pulse {
+  opacity: 0;
+  stroke: #33845e;
+  stroke-width: 2.5;
+  stroke-dasharray: 17 100;
+  stroke-linecap: round;
+}
+.oncall-mcp-wire .oncall-pulse { stroke: #6739a7; }
 .oncall-fork { height: 26px; margin-top: 6px; }
 .oncall-merge { height: 39px; margin: 5px 0 3px; }
 .oncall-branch-label {
@@ -125,22 +137,25 @@
 .oncall-results .oncall-icon { display: block; margin: 0 auto 4px; }
 
 @media (prefers-reduced-motion: no-preference) {
-  .oncall-figure.is-tracing .oncall-tools::before { animation: work-mcp-signal .6s ease-out both; }
-  .oncall-figure.is-tracing .oncall-fork path { animation: work-graph-signal .57s .43s ease-out both; }
-  .oncall-figure.is-tracing .oncall-merge path { animation: work-graph-signal .62s .88s ease-out both; }
-  .oncall-figure.is-tracing .oncall-results .oncall-icon { animation: work-output-arrival .42s 1.3s ease-out both; }
+  .oncall-figure.is-tracing .oncall-tool img { animation: work-node-arrival .62s ease-out both; }
+  .oncall-figure.is-tracing .oncall-tool:last-child img { animation-delay: .73s; }
+  .oncall-figure.is-tracing .oncall-mcp-wire .oncall-pulse { animation: work-signal-travel .8s .12s linear both; }
+  .oncall-figure.is-tracing .oncall-fork .oncall-pulse { animation: work-signal-travel .74s .85s linear both; }
+  .oncall-figure.is-tracing .oncall-agents .oncall-icon { animation: work-node-arrival .64s 1.4s ease-out both; }
+  .oncall-figure.is-tracing .oncall-inbound { animation: work-signal-travel .65s 1.72s linear both; }
+  .oncall-figure.is-tracing .oncall-outbound { animation: work-signal-travel .75s 2.25s linear both; }
+  .oncall-figure.is-tracing .oncall-results .oncall-icon { animation: work-node-arrival .66s 2.79s ease-out both; }
+  .oncall-figure.is-tracing .oncall-results li:nth-child(2) .oncall-icon { animation-delay: 2.92s; }
+  .oncall-figure.is-tracing .oncall-results li:nth-child(3) .oncall-icon { animation-delay: 3.05s; }
 }
-@keyframes work-mcp-signal {
-  0%, 100% { border-color: #a395b8; }
-  48% { border-color: #633ba8; }
+@keyframes work-signal-travel {
+  0% { opacity: 0; stroke-dashoffset: 17; }
+  12%, 88% { opacity: 1; }
+  100% { opacity: 0; stroke-dashoffset: -100; }
 }
-@keyframes work-graph-signal {
-  0%, 100% { stroke: #8bb09d; stroke-width: 1; }
-  50% { stroke: #38795e; stroke-width: 2; }
-}
-@keyframes work-output-arrival {
-  0%, 100% { transform: translateY(0); }
-  52% { transform: translateY(-3px); }
+@keyframes work-node-arrival {
+  0%, 100% { translate: 0 0; filter: none; }
+  45% { translate: 0 -4px; filter: drop-shadow(0 3px 6px #326c5580); }
 }
 
 .visually-hidden {

@@ -58,28 +58,28 @@ img { display: block; max-width: 100%; }
   position: fixed;
   z-index: 20;
   inset: 0 0 auto;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(70px, 1fr) auto minmax(70px, 1fr);
   align-items: center;
-  justify-content: space-between;
   min-height: var(--nav-height);
-  gap: 24px;
+  gap: clamp(8px, 1.55vw, 24px);
   padding-inline: 27px;
   background: var(--nav);
   color: #fafafa;
 }
-.wordmark, .nav-links a, .menu-toggle {
+.nav-links a, .menu-toggle {
   font-family: Inter, system-ui, sans-serif;
   text-decoration: none;
   text-transform: uppercase;
   font-weight: 700;
   letter-spacing: .09em;
 }
-.wordmark { display: inline-flex; align-items: center; min-height: 44px; font-size: 1.04rem; }
-.nav-links { display: flex; align-items: center; gap: clamp(13px, 2.45vw, 32px); margin-inline-start: auto; }
-.nav-links a { position: relative; display: grid; align-items: center; min-height: 44px; font-size: .74rem; }
+.nav-links { display: flex; grid-area: 1 / 2; align-items: center; gap: clamp(18px, 2.65vw, 43px); }
+.nav-links a { position: relative; display: grid; align-items: center; min-height: 44px; font-size: .74rem; white-space: nowrap; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { color: #c7eadb; }
 .menu-toggle {
   display: none;
+  grid-area: 1 / 2;
   min-width: 55px;
   min-height: 42px;
   padding: 0 10px;
@@ -92,6 +92,8 @@ img { display: block; max-width: 100%; }
 
 .language-switch {
   display: inline-flex;
+  grid-area: 1 / 3;
+  justify-self: end;
   align-items: center;
   gap: 4px;
   flex: none;
@@ -362,22 +364,22 @@ img { display: block; max-width: 100%; }
   .entry-name { font-size: .93rem; }
 }
 
-@media (max-width: 980px) {
+@media (max-width: 780px) {
   :root { --nav-height: 60px; }
-  .wordmark { margin-inline-end: auto; font-size: clamp(.74rem, 3.2vw, .89rem); }
   .js .menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
   .site-header { gap: 8px; padding-inline: clamp(11px, 3vw, 19px); }
   .language-switch { padding-inline-start: 5px; }
   .nav-links {
     position: absolute;
     inset: var(--nav-height) 0 auto;
+    grid-area: auto;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
-    margin-inline-start: 0;
     padding: 4px 20px 12px;
     background: var(--nav);
   }
+  .nav-links a { justify-content: center; }
   .js .nav-links[data-open="false"] { display: none; }
 }
 
