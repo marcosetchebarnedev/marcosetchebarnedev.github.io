@@ -40,44 +40,31 @@
 
 
 <main id="contenido" class="profile-page work-page shell">
-  <header class="profile-heading work-heading">
-    <p class="profile-kicker">How I Work</p>
-    <h1>From problem to production</h1>
-    <p class="profile-intro">I take ownership of the full cycle. I help define the problem, propose alternatives, and follow up after deployment.</p>
+  <header class="work-hero">
+    <div class="profile-heading work-heading">
+      <p class="profile-kicker">How I Work</p>
+      <h1>From problem to production</h1>
+      <p class="profile-intro">I ask hard questions early, build with the team, and take responsibility for what goes into production.</p>
+    </div>
+    <img class="work-illustration" src="../assets/workflow-illustration.svg" alt="" width="560" height="387">
   </header>
 
-  <section class="work-cycle-section" aria-labelledby="ciclo-de-trabajo">
-    <h2 class="profile-section-title" id="ciclo-de-trabajo">The delivery cycle</h2>
-    <ol class="work-cycle">
+  <section class="work-story-section" aria-labelledby="ciclo-de-trabajo">
+    <h2 class="visually-hidden" id="ciclo-de-trabajo">How I ship changes</h2>
+    <ol class="work-story">
       <li>
-        <span class="work-step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 21l-4.2-4.2m2.2-5.8a8 8 0 1 1-16 0 8 8 0 0 1 16 0ZM9 8.1a2.1 2.1 0 1 1 3.6 1.5c-.7.6-1.6 1-1.6 2.4m0 2.7h.01"/></svg></span>
-        <div><h3>Understand and challenge</h3><p>I clarify the problem with the team and challenge assumptions that could change the solution.</p></div>
+        <h3>Define the problem together</h3>
+        <p>I challenge assumptions, propose options, and agree with the team on how to measure the outcome.</p>
       </li>
       <li>
-        <span class="work-step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18h6m-5 3h4M8.5 15.5c0-1.9-3-3.1-3-6.2a6.5 6.5 0 1 1 13 0c0 3.1-3 4.3-3 6.2m-3.5-8v4m-2-2h4"/></svg></span>
-        <div><h3>Propose and align</h3><p>I put alternatives on the table and agree with the team on what to deliver and how to evaluate the outcome.</p></div>
+        <h3>Build and ship</h3>
+        <p>I implement, test, and coordinate the rollout with the teams that rely on the change.</p>
       </li>
       <li>
-        <span class="work-step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 6-4 6 4 6m8-12 4 6-4 6m-2.5-14-3 16"/></svg></span>
-        <div><h3>Build and validate</h3><p>I build, test, and review changes with the teams that depend on them.</p></div>
-      </li>
-      <li>
-        <span class="work-step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18h11a3.5 3.5 0 0 0 .7-6.9 5.8 5.8 0 0 0-11.3-1A4 4 0 0 0 7 18Zm5-1v-6m-2.5 2.5 2.5-2.5 2.5 2.5"/></svg></span>
-        <div><h3>Deploy and monitor</h3><p>I coordinate the rollout and observe how the change behaves in production.</p></div>
-      </li>
-      <li>
-        <span class="work-step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 7.7A8.7 8.7 0 0 0 5.1 6L3 8m0-5v5h5m-4 8.3A8.7 8.7 0 0 0 18.9 18l2.1-2m0 5v-5h-5"/></svg></span>
-        <div><h3>Operate and iterate</h3><p>I measure the outcome in production and use what I learn to decide what to adjust.</p></div>
+        <h3 id="guardia">Own it in production</h3>
+        <p>I monitor the change. On call, I assess impact, fix or escalate incidents, and follow through until the service is stable.</p>
       </li>
     </ol>
-  </section>
-
-  <section class="profile-section work-oncall" aria-labelledby="guardia">
-    <span class="work-oncall-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h4l3-6 4 12 3-6h4"/></svg></span>
-    <div>
-      <h2 id="guardia">On-call ownership</h2>
-      <p>When an incident occurs, I assess the impact, apply a fix or escalate with context, and follow through until the service is stable and the incident is closed.</p>
-    </div>
   </section>
 
   <section class="profile-section work-activity" aria-labelledby="actividad">
@@ -105,11 +92,11 @@
   </section>
 
   <section class="profile-section" aria-labelledby="entregas">
-    <h2 class="profile-section-title" id="entregas">Selected examples</h2>
+    <h2 class="profile-section-title" id="entregas">Selected work</h2>
     <ul class="work-examples">
-      <li><a class="profile-text-link" href="experience/mercado-libre.html">Mercado Libre</a><span>Experimentation, rollout, and follow-up</span></li>
-      <li><a class="profile-text-link" href="projects/electronical.html">Electronical</a><span>Storefront, payments, and production migration</span></li>
-      <li><a class="profile-text-link" href="projects/mipos.html">MiPOS</a><span>From requirements to a point-of-sale system</span></li>
+      <li><a class="profile-text-link" href="experience/mercado-libre.html">Mercado Libre</a></li>
+      <li><a class="profile-text-link" href="projects/electronical.html">Electronical</a></li>
+      <li><a class="profile-text-link" href="projects/mipos.html">MiPOS</a></li>
     </ul>
   </section>
 </main>

@@ -21,10 +21,8 @@
           <link rel="icon" href="favicon.ico?v=terminal" sizes="16x16 32x32 48x48">
           <link rel="icon" href="favicon.svg?v=terminal" type="image/svg+xml" sizes="any">
           <link rel="stylesheet" href="styles.css">
-          <link rel="stylesheet" href="ai-workflow.css">
           <script src="menu.js" defer></script>
-          <script src="ai-workflow.js" defer></script>
-        <link rel="alternate" hreflang="es" href="index.html">
+          <link rel="alternate" hreflang="es" href="index.html">
           <link rel="alternate" hreflang="en" href="en/index.html">
           </head>
         <body>
@@ -112,109 +110,6 @@
 
           </article>
         </div>
-  </section>
-  <section class="home-section ai-home shell" aria-labelledby="uso-de-ia">
-    <h2 id="uso-de-ia">IA en ingeniería</h2>
-    <div class="ai-stage">
-      <header class="ai-console-head">
-        <div class="ai-session-title">
-          <span class="ai-window-mark" aria-hidden="true"></span>
-          <h3>Claude Code</h3>
-          <span class="ai-demo-label">Demo</span>
-        </div>
-        <div class="ai-session-controls">
-          <button class="ai-control ai-pause" type="button" aria-label="Pausar animación" title="Pausar animación" data-pause="Pausar animación" data-resume="Reanudar animación" hidden>
-            <span class="ai-pause-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5v14m6-14v14"/></svg></span><span class="ai-play-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 11 7-11 7z"/></svg></span>
-          </button>
-          <button class="ai-control ai-replay" type="button" aria-label="Repetir sesión" title="Repetir sesión" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11a9 9 0 1 1 2.2 7m-2.2-13v6h6"/></svg></button>
-        </div>
-      </header>
-
-      <div class="ai-session-input">
-        <div class="ai-terminal-prompt"><span aria-hidden="true">›</span><code class="ai-command" data-enter="1" data-finish="2"><span class="ai-command-text">/pr-review 214</span></code></div>
-        <div class="ai-terminal-toolbar"><code>worktree/pr-214</code><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10Z m-3-10 2 2 4-4"/></svg> Solo lectura</span></div>
-      </div>
-
-      <div class="ai-console-body">
-        <section class="ai-terminal" aria-label="Actividad de la sesión">
-          <ol class="ai-terminal-log">
-            <li data-enter="2" data-finish="3">
-              <span class="ai-log-tag">skill</span><div><code>.claude/skills/pr-review/SKILL.md</code></div>
-            </li>
-            <li data-enter="3" data-finish="4">
-              <span class="ai-log-tag">mcp</span><div><code>PR #214 · SHOP-214</code><span>El stock se descuenta una sola vez por evento.</span></div>
-            </li>
-            <li data-enter="4" data-finish="5">
-              <span class="ai-log-tag">agent</span><div><code>Arranca diff-review</code></div>
-            </li>
-            <li data-enter="5" data-finish="6">
-              <span class="ai-log-tag">agent</span><div><code>Arranca retry-test en paralelo</code></div>
-            </li>
-            <li data-enter="6" data-finish="7">
-              <span class="ai-log-tag">diff</span><div>El webhook actualiza el stock en cada entrega.</div>
-            </li>
-            <li data-enter="7" data-finish="8">
-              <span class="ai-log-tag">test</span><div><code>retry_idempotency</code> <b class="ai-fail">FALLÓ</b></div>
-            </li>
-          </ol>
-          <div class="ai-result" data-enter="8" data-finish="9">
-            <strong>Resultado de la revisión</strong>
-            <p>El reintento del webhook descuenta stock dos veces.</p>
-            <span>La prueba de idempotencia reprodujo el fallo. Queda en manos del equipo decidir el cambio.</span>
-          </div>
-        </section>
-
-        <section class="ai-graph" aria-label="Grafo del workflow">
-          <div class="ai-graph-kicker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v5m-6 5v-5h12v5M9 3h6v4H9zM3 17h6v4H3zm12 0h6v4h-6z"/></svg> Grafo del workflow</div>
-          <div class="ai-graph-flow">
-            <div class="ai-orchestrator ai-node" data-enter="2" data-finish="6">
-              <img class="ai-avatar" src="assets/claude-avatar.svg" alt="" width="104" height="104">
-              <div><strong>Claude Code</strong><span>Orquesta la revisión</span></div>
-            </div>
-            <span class="ai-stem" data-enter="2" data-finish="3" aria-hidden="true"></span>
-            <div class="ai-resources" data-enter="2" data-finish="4" aria-label="Contexto de revisión">
-              <div class="ai-node" data-enter="2" data-finish="3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h11l3 3v15H5zM15 3v5h4M8 12h8m-8 4h6"/></svg><div><strong>Skill</strong><code>pr-review</code></div></div>
-              <div class="ai-node" data-enter="3" data-finish="4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5V3m-6 9H3m18 0h-3m-6 7v2M7 7h10v10H7zM10 12h4m-2-2v4"/></svg><div><strong>MCP</strong><code>PR + SHOP-214</code></div></div>
-            </div>
-            <svg class="ai-wire ai-wire--fork" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-              <g data-enter="4" data-finish="5">
-                <path d="M100 0v7q0 5-6 5H56q-6 0-6 6v6" pathLength="100"/>
-                <path class="ai-pulse" d="M100 0v7q0 5-6 5H56q-6 0-6 6v6" pathLength="100"/>
-              </g>
-              <g data-enter="5" data-finish="6">
-                <path d="M100 0v7q0 5 6 5h38q6 0 6 6v6" pathLength="100"/>
-                <path class="ai-pulse" d="M100 0v7q0 5 6 5h38q6 0 6 6v6" pathLength="100"/>
-              </g>
-            </svg>
-            <div class="ai-subagents">
-              <div class="ai-node ai-subagent" data-enter="4" data-finish="6">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg><div><strong>diff-review</strong><span>Revisa el cambio</span></div>
-                <small class="ai-branch-result" data-enter="6" data-finish="7">El webhook descuenta stock dos veces</small>
-              </div>
-              <div class="ai-node ai-subagent" data-enter="5" data-finish="7">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6m-5 0v7l-5 8a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-8V3m-6 12h8"/></svg><div><strong>retry-test</strong><span>Prueba el reintento</span></div>
-                <small class="ai-branch-result" data-enter="7" data-finish="8">La prueba falla al repetir el evento</small>
-              </div>
-            </div>
-            <svg class="ai-wire ai-wire--join" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-              <g data-enter="6" data-finish="7">
-                <path d="M50 0v6q0 6 6 6h38q6 0 6 6v6" pathLength="100"/>
-                <path class="ai-pulse" d="M50 0v6q0 6 6 6h38q6 0 6 6v6" pathLength="100"/>
-              </g>
-              <g data-enter="7" data-finish="8">
-                <path d="M150 0v6q0 6-6 6h-38q-6 0-6 6v6" pathLength="100"/>
-                <path class="ai-pulse" d="M150 0v6q0 6-6 6h-38q-6 0-6 6v6" pathLength="100"/>
-              </g>
-            </svg>
-            <div class="ai-review ai-node" data-enter="8" data-finish="9">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h11l3 3v15H5zM15 3v5h4m-11 7 2 2 5-5"/></svg><div><strong>Síntesis de Claude</strong><span>Doble descuento confirmado por la prueba</span></div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </div>
-
-    <p class="ai-context">Diseño workflows reutilizables para tareas como revisar PRs. Una skill aplica el checklist del equipo, MCP trae el contexto y un harness personalizado define permisos y coordina los subagentes. Comparto skills y conectores como plugins para que el equipo pueda usar el mismo flujo.</p>
   </section>
 </main>
 

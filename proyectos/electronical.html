@@ -43,23 +43,41 @@
       <article class="project-case project-case--electronical shell">
         <header class="project-hero">
           <div class="project-lead">
-            <p class="project-meta">Forward Deployed Engineer · Proyecto independiente de e-commerce · Uruguay</p>
-            <h1>Electronical</h1>
-            <p class="project-intro">Construí una tienda de electrónica desde cero y llevé el catálogo, los pagos y la operación a producción.</p>
+            <div>
+              <p class="project-meta">Forward Deployed Engineer · E-commerce</p>
+              <h1>Electronical</h1>
+              <p class="project-intro">Construí y puse en producción una tienda de electrónica desde cero.</p>
+            </div>
             <a class="action project-site-link" href="https://electronical.com.uy/" target="_blank" rel="noopener">Visitar Electronical</a>
           </div>
           <figure class="project-preview">
-            <img src="../assets/electronical-actual.jpg" alt="Portada de Electronical con las ofertas del catálogo." width="1440" height="900" decoding="async">
+            <div class="project-browser">
+              <div class="project-browser-bar" aria-hidden="true"><span></span>electronical.com.uy</div>
+              <img src="../assets/electronical-actual.jpg" alt="Portada de Electronical con las ofertas del catálogo." width="1440" height="900" decoding="async">
+            </div>
           </figure>
         </header>
 
-        <section class="project-section" aria-labelledby="entrega-electronical">
-          <h2 id="entrega-electronical">De la tienda a producción</h2>
-          <div class="project-columns">
-            <p><strong>Desarrollo.</strong> Implementé un tema propio en PHP sobre WooCommerce y conecté catálogo, variantes, stock, envío y retiro con el checkout.</p>
-            <p><strong>Migración.</strong> Preparé el respaldo y el cambio de dominio. Desplegué en Oracle Cloud con Nginx y MariaDB, y verifiqué los pedidos y el inventario después del corte.</p>
-          </div>
-          <h3 class="project-stack-label" id="stack-electronical">Stack</h3>
+        <section class="project-section project-story" aria-labelledby="entrega-electronical">
+          <h2 id="entrega-electronical">De catálogo a producción</h2>
+          <dl class="project-points">
+            <div>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16v13H4zM4 10h16M8 14h3m2 0h3m-8 3h8"/></svg><span>Tienda a medida</span></dt>
+              <dd>Tema PHP con catálogo, variantes, stock y envíos conectados.</dd>
+            </div>
+            <div>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v14H4zM4 9h16M8 14h3m2 0h3"/></svg><span>Pagos integrados</span></dt>
+              <dd>Mercado Pago Checkout Pro en WooCommerce.</dd>
+            </div>
+            <div>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18h10a3.8 3.8 0 0 0 0-7.6 5.6 5.6 0 0 0-10.7-.8A4.25 4.25 0 0 0 7 18Zm3-5 2 2 3-3"/></svg><span>Migración a Oracle Cloud</span></dt>
+              <dd>Pedidos e inventario preservados durante el cambio de dominio.</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="project-technology" aria-labelledby="stack-electronical">
+          <h2 id="stack-electronical">Stack</h2>
           <!-- Marcas SVG de Simple Icons y Devicon. https://github.com/simple-icons/simple-icons · https://github.com/devicons/devicon -->
           <ul class="project-stack" aria-labelledby="stack-electronical">
             <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12 5.688C5.373 5.688 0 8.514 0 12s5.373 6.313 12 6.313S24 15.486 24 12c0-3.486-5.373-6.312-12-6.312zm-3.26 7.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327 1.681H3.652l1.23-6.326h2.65c.797 0 1.378.209 1.744.628.366.418.476 1.002.33 1.752a2.836 2.836 0 0 1-.305.847c-.143.255-.33.49-.561.703zm4.024.715l.543-2.799c.063-.318.039-.536-.068-.651-.107-.116-.336-.174-.687-.174H11.46l-.704 3.625H9.388l1.23-6.327h1.367l-.327 1.682h1.218c.767 0 1.295.134 1.586.401s.378.7.263 1.299l-.572 2.944h-1.389zm7.597-2.265a2.782 2.782 0 0 1-.305.847c-.143.255-.33.49-.561.703a2.44 2.44 0 0 1-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327 1.682h-1.378l1.23-6.326h2.649c.797 0 1.378.209 1.744.628.366.417.477 1.001.331 1.751zM17.766 10.207h-.943l-.516 2.648h.838c.557 0 .971-.105 1.242-.314.272-.21.455-.559.551-1.049.092-.47.049-.802-.125-.995s-.524-.29-1.047-.29z"/></svg><span>PHP</span></li>
@@ -72,20 +90,20 @@
           </ul>
         </section>
 
-        <section class="project-section" aria-labelledby="visibilidad-electronical">
+        <section class="project-section project-story" aria-labelledby="visibilidad-electronical">
           <h2 id="visibilidad-electronical">SEO, GEO e indexación</h2>
-          <dl class="project-details">
+          <dl class="project-points">
             <div>
-              <dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.8" cy="10.8" r="5.8"/><path d="m15 15 4.7 4.7M8.5 10.8l1.4 1.4 2.8-2.8"/></svg><span>Portada indexada</span></dt>
-              <dd>Revisé el sitemap, las URL canónicas y el rastreo. Confirmé la indexación de la portada en Search Console.</dd>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 20.8l-4-4M18 11a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"/></svg><span>Search Console</span></dt>
+              <dd>Verifiqué la indexación de la portada.</dd>
             </div>
             <div>
-              <dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8.5 6-4 6 4 6m7-12 4 6-4 6m-2.1-14-2.8 16"/></svg><span>Búsqueda generativa</span></dt>
-              <dd>Estructuré la identidad de la tienda, los productos y las variantes en JSON-LD para que los buscadores puedan interpretar el catálogo.</dd>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8.5 6-4 6 4 6m7-12 4 6-4 6m-2.1-14-2.8 16"/></svg><span>JSON-LD</span></dt>
+              <dd>Estructuré productos y variantes para los buscadores.</dd>
             </div>
             <div>
-              <dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v13H4zM4 10h16m-12 4h4m-4 2.5h7"/></svg><span>Catálogo comercial</span></dt>
-              <dd>Publiqué un feed para Google Merchant Center que toma precios y disponibilidad de WooCommerce.</dd>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 5h14v14H5zm0 5h14m-11 5h3m3 0h2"/></svg><span>Google Merchant Center</span></dt>
+              <dd>Feed sincronizado con precios y stock de WooCommerce.</dd>
             </div>
           </dl>
         </section>

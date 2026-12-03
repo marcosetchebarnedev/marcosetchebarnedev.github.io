@@ -43,48 +43,53 @@
       <article class="project-case project-case--mipos shell">
         <header class="project-hero">
           <div class="project-lead">
-            <p class="project-meta">Forward Deployed Engineer · Mayo a diciembre de 2025</p>
-            <h1>MiPOS</h1>
-            <p class="project-intro">Entregué un punto de venta para que los comercios pudieran registrar ventas, controlar stock y consultar su caja en un solo lugar.</p>
+            <div>
+              <p class="project-meta">Forward Deployed Engineer · Mayo a diciembre de 2025</p>
+              <h1>MiPOS</h1>
+              <p class="project-intro">Un punto de venta que reúne ventas, inventario y caja en una sola operación.</p>
+            </div>
             <a class="action project-site-link" href="https://www.mipos.online/uy" target="_blank" rel="noopener">Visitar MiPOS</a>
           </div>
           <figure class="project-preview">
-            <img src="../assets/mipos-actual.jpg" alt="Portada de MiPOS con una vista del panel de punto de venta." width="1440" height="900" decoding="async">
+            <div class="project-browser">
+              <div class="project-browser-bar" aria-hidden="true"><span></span>mipos.online</div>
+              <img src="../assets/mipos-actual.jpg" alt="Portada de MiPOS con una vista del panel de punto de venta." width="1440" height="900" decoding="async">
+            </div>
           </figure>
         </header>
 
-        <section class="project-section" aria-labelledby="flujo-mipos">
-          <h2 id="flujo-mipos">Del mostrador al cierre de caja</h2>
-          <dl class="project-details">
+        <section class="project-section project-story" aria-labelledby="flujo-mipos">
+          <h2 id="flujo-mipos">De la venta al cierre de caja</h2>
+          <dl class="project-points">
             <div>
-              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16v11H4zM4 10h16M7 14h4"/></svg><span>Caja</span></dt>
-              <dd>Registrar una venta y su medio de pago.</dd>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v14H4zM4 9h16M8 14h3m2 0h3"/></svg><span>Venta</span></dt>
+              <dd>Registrar el cobro y su medio de pago.</dd>
             </div>
             <div>
-              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 4v10l-8 4-8-4V7l8-4Zm-8 4 8 4 8-4m-8 4v10M8 5l8 4"/></svg><span>Inventario</span></dt>
-              <dd>Descontar las unidades vendidas y detectar qué reponer.</dd>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 4v10l-8 4-8-4V7l8-4Zm-8 4 8 4 8-4m-8 4v10"/></svg><span>Inventario</span></dt>
+              <dd>Actualizar el stock al vender y detectar qué reponer.</dd>
             </div>
             <div>
-              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4v16h16M8 16v-4m4 4V8m4 8v-6m4 6V5"/></svg><span>Reportes</span></dt>
-              <dd>Revisar ventas, cobros y movimientos de caja por período.</dd>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5v14h16M8 15v-3m4 3V8m4 7v-5m4 5V6"/></svg><span>Reportes</span></dt>
+              <dd>Consultar ventas y movimientos de caja por período.</dd>
             </div>
           </dl>
         </section>
 
-        <section class="project-section" aria-labelledby="mi-aporte-mipos">
-          <h2 id="mi-aporte-mipos">De los requisitos al despliegue</h2>
-          <dl class="project-details">
+        <section class="project-section project-story" aria-labelledby="mi-aporte-mipos">
+          <h2 id="mi-aporte-mipos">Qué entregué</h2>
+          <dl class="project-points">
             <div>
-              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v14H4zM4 9h16M9 9v10m3-6h5m-5 3h3"/></svg><span>Producto e interfaz</span></dt>
-              <dd>Relevé los requisitos, escribí las especificaciones y diseñé la experiencia del comercio.</dd>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16v13H4zM4 10h16M8 14h3m2 0h3m-8 3h8"/></svg><span>Producto</span></dt>
+              <dd>Requisitos, especificaciones e interfaz.</dd>
             </div>
             <div>
-              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6-5 6 5 6m6-12 5 6-5 6m-2.5-14-1 16"/></svg><span>Aplicación y datos</span></dt>
-              <dd>Implementé el frontend y el backend, diseñé la base de datos y conecté las pantallas con los registros del negocio.</dd>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8.5 6-4 6 4 6m7-12 4 6-4 6m-2.1-14-2.8 16"/></svg><span>Aplicación</span></dt>
+              <dd>Frontend, backend y base de datos.</dd>
             </div>
             <div>
-              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18h11a3.5 3.5 0 0 0 .7-6.9 5.8 5.8 0 0 0-11.3-1A4 4 0 0 0 7 18Zm5-1v-6m-2.5 2.5 2.5-2.5 2.5 2.5"/></svg><span>Producción</span></dt>
-              <dd>Gestioné el despliegue del punto de venta para la operación diaria de los comercios.</dd>
+              <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18h10a3.8 3.8 0 0 0 0-7.6 5.6 5.6 0 0 0-10.7-.8A4.25 4.25 0 0 0 7 18Zm3-5 2 2 3-3"/></svg><span>Despliegue</span></dt>
+              <dd>Puesta en marcha para la operación diaria de los comercios.</dd>
             </div>
           </dl>
         </section>
