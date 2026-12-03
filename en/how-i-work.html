@@ -21,7 +21,7 @@
           <link rel="icon" href="../favicon.ico?v=terminal" sizes="16x16 32x32 48x48">
           <link rel="icon" href="../favicon.svg?v=terminal" type="image/svg+xml" sizes="any">
           <link rel="stylesheet" href="../styles.css?v=adaptive-footer">
-          <link rel="stylesheet" href="../perfil.css">
+          <link rel="stylesheet" href="../perfil.css?v=oncall-graph">
           <script src="../menu.js?v=adaptive-footer" defer></script>
         <link rel="alternate" hreflang="es" href="../forma-de-trabajo.html">
           <link rel="alternate" hreflang="en" href="how-i-work.html">
@@ -45,7 +45,44 @@
       <h1>How I work</h1>
       <p class="profile-intro">I help my team adopt AI by building reusable workflows for reviewing PRs and preparing releases.</p>
     </div>
-    <img class="work-illustration" src="../assets/workflow-illustration.svg" alt="" width="560" height="387">
+    <figure class="oncall-figure">
+      <figcaption id="revision-de-guardia">
+        <strong>On-call review skill</strong>
+        <span>A workflow I built for the team.</span>
+      </figcaption>
+      <!-- Marks from the Datadog press kit and OpenAI brand assets. -->
+      <div class="oncall-tools">
+        <div class="oncall-tool">
+          <img src="../assets/datadog-mark.svg" alt="" width="30" height="30">
+          <strong>Datadog</strong>
+          <span>Alerts, metrics, and logs</span>
+        </div>
+        <span class="oncall-mcp">MCP</span>
+        <div class="oncall-tool">
+          <img class="oncall-blossom" src="../assets/openai-blossom.svg" alt="" width="30" height="30">
+          <strong>ChatGPT</strong>
+          <span>Coordinates the graph</span>
+        </div>
+      </div>
+      <svg class="oncall-wires oncall-fork" viewBox="0 0 240 24" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M180 0v6Q180 12 174 12H66Q60 12 60 18V24M180 6V24"/>
+      </svg>
+      <p class="oncall-branch-label">Parallel subagents</p>
+      <ul class="oncall-agents" aria-label="Parallel subagents">
+        <li><svg class="oncall-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h4l2-5 4 10 3-5h5"/></svg><div><strong>Triage</strong><span>Signals and impact</span></div></li>
+        <li><svg class="oncall-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v5l3 2m6-2a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg><div><strong>Investigation</strong><span>Timeline and context</span></div></li>
+      </ul>
+      <svg class="oncall-wires oncall-merge" viewBox="0 0 240 40" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M60 0v5q0 6 6 6h48q6 0 6 6v15M180 0v5q0 6-6 6h-48q-6 0-6 6v15"/>
+        <path d="M40 40v-6q0-5 5-5h150q5 0 5 5v6M120 32v8"/>
+        <circle cx="120" cy="29" r="2"/>
+      </svg>
+      <ul class="oncall-results">
+        <li><svg class="oncall-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4zm4 4h8m-8 3h6"/></svg><strong>On-call summary</strong><span>Sent to the team</span></li>
+        <li><svg class="oncall-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 15V7m10 8v-4a3 3 0 0 0-3-3h-2m0 0 2-2m-2 2 2 2M7 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm0 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm10 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg><strong>Pull request</strong><span>Opened when a fix is needed</span></li>
+        <li><svg class="oncall-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h10l4 4v14H5zm10 0v5h4m-11 4h8m-8 4h6"/></svg><strong>Postmortem</strong><span>Timeline and action items</span></li>
+      </ul>
+    </figure>
   </header>
 
   <section class="work-story-section" aria-labelledby="ciclo-de-trabajo">
