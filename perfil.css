@@ -154,8 +154,8 @@
   100% { opacity: 0; stroke-dashoffset: -100; }
 }
 @keyframes work-node-arrival {
-  0%, 100% { translate: 0 0; filter: none; }
-  45% { translate: 0 -4px; filter: drop-shadow(0 3px 6px #326c5580); }
+  0%, 100% { translate: 0 0; filter: var(--oncall-icon-filter, none); }
+  45% { translate: 0 -4px; filter: var(--oncall-icon-filter, brightness(1)) drop-shadow(0 3px 6px #326c5580); }
 }
 
 .visually-hidden {

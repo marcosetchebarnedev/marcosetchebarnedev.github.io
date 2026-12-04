@@ -20,8 +20,10 @@
           <meta property="og:image:alt" content="Retrato de Marcos Etchebarne, Senior Software Engineer, sobre el fondo verde del portafolio.">
           <link rel="icon" href="favicon.ico?v=terminal" sizes="16x16 32x32 48x48">
           <link rel="icon" href="favicon.svg?v=terminal" type="image/svg+xml" sizes="any">
+          <script src="theme.js"></script>
           <link rel="stylesheet" href="styles.css?v=centered-nav">
-          <link rel="stylesheet" href="perfil.css?v=oncall-flow">
+          <link rel="stylesheet" href="perfil.css?v=oncall-flow-dark">
+          <link rel="stylesheet" href="theme.css">
           <script src="menu.js?v=adaptive-footer" defer></script>
           <script src="work-oncall.js?v=oncall-flow" defer></script>
         <link rel="alternate" hreflang="es" href="forma-de-trabajo.html">
@@ -31,6 +33,10 @@
 
       <a class="skip" href="#contenido">Ir al contenido</a>
       <header class="site-header">
+        <button class="theme-toggle" type="button" aria-label="Modo oscuro" aria-pressed="false" title="Modo oscuro" hidden>
+          <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14A8.6 8.6 0 0 1 10 3.5 8.7 8.7 0 1 0 20.5 14Z"/></svg>
+          <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2m0 15v2m9.5-9.5h-2m-15 0h-2m16.2-6.7-1.4 1.4M6.7 17.3l-1.4 1.4m13.4 0-1.4-1.4M6.7 6.7 5.3 5.3"/></svg>
+        </button>
         <button class="menu-toggle" type="button" aria-controls="menu-principal" aria-expanded="false">Menú</button>
         <nav class="nav-links" id="menu-principal" aria-label="Navegación principal" data-open="false">
           <a href="index.html">Inicio</a><a href="experiencia.html">Experiencia</a><a href="proyectos.html">Proyectos</a><a href="forma-de-trabajo.html" aria-current="page">Forma de trabajo</a><a href="assets/Marcos-Etchebarne-CV.pdf">CV</a><a href="sobre-mi.html">Sobre mí</a>

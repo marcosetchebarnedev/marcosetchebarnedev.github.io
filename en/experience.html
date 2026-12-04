@@ -20,7 +20,9 @@
       <meta property="og:image:alt" content="Portrait of Marcos Etchebarne, Senior Software Engineer, on the portfolio’s green background.">
       <link rel="icon" href="../favicon.ico?v=terminal" sizes="16x16 32x32 48x48">
       <link rel="icon" href="../favicon.svg?v=terminal" type="image/svg+xml" sizes="any">
+      <script src="../theme.js"></script>
       <link rel="stylesheet" href="../styles.css?v=centered-nav">
+      <link rel="stylesheet" href="../theme.css">
       <script src="../menu.js?v=adaptive-footer" defer></script>
     <link rel="alternate" hreflang="es" href="../experiencia.html">
           <link rel="alternate" hreflang="en" href="experience.html">
@@ -29,6 +31,10 @@
 
   <a class="skip" href="#contenido">Skip to content</a>
   <header class="site-header">
+    <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+      <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14A8.6 8.6 0 0 1 10 3.5 8.7 8.7 0 1 0 20.5 14Z"/></svg>
+      <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2m0 15v2m9.5-9.5h-2m-15 0h-2m16.2-6.7-1.4 1.4M6.7 17.3l-1.4 1.4m13.4 0-1.4-1.4M6.7 6.7 5.3 5.3"/></svg>
+    </button>
     <button class="menu-toggle" type="button" aria-controls="menu-principal" aria-expanded="false">Menu</button>
     <nav class="nav-links" id="menu-principal" aria-label="Main navigation" data-open="false">
       <a href="index.html">Home</a><a href="experience.html" aria-current="page">Experience</a><a href="projects.html">Projects</a><a href="how-i-work.html">How I Work</a><a href="../assets/Marcos-Etchebarne-CV.pdf">CV</a><a href="about.html">About Me</a>
